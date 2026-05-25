@@ -1,0 +1,1300 @@
+--------- beginning of crash
+05-18 20:46:46.633 E/AndroidRuntime(21233): FATAL EXCEPTION: main
+05-18 20:46:46.633 E/AndroidRuntime(21233): Process: com.example.easytdlib, PID: 21233
+05-18 20:46:46.633 E/AndroidRuntime(21233): java.lang.RuntimeException: Unable to create service com.example.easytdlib.service.CallListenerService: java.lang.SecurityException: Starting FGS with type phoneCall callerApp=ProcessRecord{fa5721f 21233:com.example.easytdlib/u0a682} targetSDK=36 requires permissions: all of the permissions allOf=true [android.permission.FOREGROUND_SERVICE_PHONE_CALL] any of the permissions allOf=false [android.permission.MANAGE_OWN_CALLS, android.app.role.DIALER] 
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:5582)
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(Unknown Source:0)
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2904)
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at android.os.Looper.loop(Looper.java:302)
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at java.lang.reflect.Method.invoke(Native Method)
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-18 20:46:46.633 E/AndroidRuntime(21233): Caused by: java.lang.SecurityException: Starting FGS with type phoneCall callerApp=ProcessRecord{fa5721f 21233:com.example.easytdlib/u0a682} targetSDK=36 requires permissions: all of the permissions allOf=true [android.permission.FOREGROUND_SERVICE_PHONE_CALL] any of the permissions allOf=false [android.permission.MANAGE_OWN_CALLS, android.app.role.DIALER] 
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3098)
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at android.os.Parcel.createException(Parcel.java:3082)
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at android.os.Parcel.readException(Parcel.java:3065)
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at android.os.Parcel.readException(Parcel.java:3007)
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at android.app.IActivityManager$Stub$Proxy.setServiceForeground(IActivityManager.java:6864)
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at android.app.Service.startForeground(Service.java:781)
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at com.example.easytdlib.service.CallListenerService.onCreate(CallListenerService.kt:41)
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:5567)
+05-18 20:46:46.633 E/AndroidRuntime(21233): 	... 9 more
+05-18 20:46:51.293 E/AndroidRuntime(21391): FATAL EXCEPTION: main
+05-18 20:46:51.293 E/AndroidRuntime(21391): Process: com.example.easytdlib, PID: 21391
+05-18 20:46:51.293 E/AndroidRuntime(21391): java.lang.RuntimeException: Unable to create service com.example.easytdlib.service.CallListenerService: java.lang.SecurityException: Starting FGS with type phoneCall callerApp=ProcessRecord{7be0625 21391:com.example.easytdlib/u0a682} targetSDK=36 requires permissions: all of the permissions allOf=true [android.permission.FOREGROUND_SERVICE_PHONE_CALL] any of the permissions allOf=false [android.permission.MANAGE_OWN_CALLS, android.app.role.DIALER] 
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:5582)
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(Unknown Source:0)
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2904)
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at android.os.Looper.loop(Looper.java:302)
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at java.lang.reflect.Method.invoke(Native Method)
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-18 20:46:51.293 E/AndroidRuntime(21391): Caused by: java.lang.SecurityException: Starting FGS with type phoneCall callerApp=ProcessRecord{7be0625 21391:com.example.easytdlib/u0a682} targetSDK=36 requires permissions: all of the permissions allOf=true [android.permission.FOREGROUND_SERVICE_PHONE_CALL] any of the permissions allOf=false [android.permission.MANAGE_OWN_CALLS, android.app.role.DIALER] 
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3098)
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at android.os.Parcel.createException(Parcel.java:3082)
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at android.os.Parcel.readException(Parcel.java:3065)
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at android.os.Parcel.readException(Parcel.java:3007)
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at android.app.IActivityManager$Stub$Proxy.setServiceForeground(IActivityManager.java:6864)
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at android.app.Service.startForeground(Service.java:781)
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at com.example.easytdlib.service.CallListenerService.onCreate(CallListenerService.kt:41)
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:5567)
+05-18 20:46:51.293 E/AndroidRuntime(21391): 	... 9 more
+05-18 20:46:54.240 E/AndroidRuntime(21508): FATAL EXCEPTION: main
+05-18 20:46:54.240 E/AndroidRuntime(21508): Process: com.example.easytdlib, PID: 21508
+05-18 20:46:54.240 E/AndroidRuntime(21508): java.lang.RuntimeException: Unable to create service com.example.easytdlib.service.CallListenerService: java.lang.SecurityException: Starting FGS with type phoneCall callerApp=ProcessRecord{d2673e0 21508:com.example.easytdlib/u0a682} targetSDK=36 requires permissions: all of the permissions allOf=true [android.permission.FOREGROUND_SERVICE_PHONE_CALL] any of the permissions allOf=false [android.permission.MANAGE_OWN_CALLS, android.app.role.DIALER] 
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:5582)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(Unknown Source:0)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2904)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at android.os.Looper.loop(Looper.java:302)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at java.lang.reflect.Method.invoke(Native Method)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-18 20:46:54.240 E/AndroidRuntime(21508): Caused by: java.lang.SecurityException: Starting FGS with type phoneCall callerApp=ProcessRecord{d2673e0 21508:com.example.easytdlib/u0a682} targetSDK=36 requires permissions: all of the permissions allOf=true [android.permission.FOREGROUND_SERVICE_PHONE_CALL] any of the permissions allOf=false [android.permission.MANAGE_OWN_CALLS, android.app.role.DIALER] 
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3098)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at android.os.Parcel.createException(Parcel.java:3082)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at android.os.Parcel.readException(Parcel.java:3065)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at android.os.Parcel.readException(Parcel.java:3007)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at android.app.IActivityManager$Stub$Proxy.setServiceForeground(IActivityManager.java:6864)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at android.app.Service.startForeground(Service.java:781)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at com.example.easytdlib.service.CallListenerService.onCreate(CallListenerService.kt:41)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:5567)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	... 9 more
+05-18 20:46:54.240 E/AndroidRuntime(21508): Caused by: android.os.RemoteException: Remote stack trace:
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at com.android.server.am.ActiveServices.validateForegroundServiceType(ActiveServices.java:2730)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at com.android.server.am.ActiveServices.setServiceForegroundInnerLocked(ActiveServices.java:2426)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at com.android.server.am.ActiveServices.setServiceForegroundLocked(ActiveServices.java:1780)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at com.android.server.am.ActivityManagerService.setServiceForeground(ActivityManagerService.java:14567)
+05-18 20:46:54.240 E/AndroidRuntime(21508): 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:3440)
+05-18 20:46:54.240 E/AndroidRuntime(21508): callee: null 2113/2848
+05-18 20:46:54.240 E/AndroidRuntime(21508): 
+05-18 21:38:13.207 E/AndroidRuntime( 2797): FATAL EXCEPTION: main
+05-18 21:38:13.207 E/AndroidRuntime( 2797): Process: com.example.easytdlib, PID: 2797
+05-18 21:38:13.207 E/AndroidRuntime( 2797): java.lang.RuntimeException: Unable to create service com.example.easytdlib.service.CallListenerService: java.lang.SecurityException: Starting FGS with type phoneCall callerApp=ProcessRecord{58c8b5a 2797:com.example.easytdlib/u0a682} targetSDK=36 requires permissions: all of the permissions allOf=true [android.permission.FOREGROUND_SERVICE_PHONE_CALL] any of the permissions allOf=false [android.permission.MANAGE_OWN_CALLS, android.app.role.DIALER] 
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:5582)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(Unknown Source:0)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2904)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at android.os.Looper.loop(Looper.java:302)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at java.lang.reflect.Method.invoke(Native Method)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): Caused by: java.lang.SecurityException: Starting FGS with type phoneCall callerApp=ProcessRecord{58c8b5a 2797:com.example.easytdlib/u0a682} targetSDK=36 requires permissions: all of the permissions allOf=true [android.permission.FOREGROUND_SERVICE_PHONE_CALL] any of the permissions allOf=false [android.permission.MANAGE_OWN_CALLS, android.app.role.DIALER] 
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3098)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at android.os.Parcel.createException(Parcel.java:3082)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at android.os.Parcel.readException(Parcel.java:3065)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at android.os.Parcel.readException(Parcel.java:3007)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at android.app.IActivityManager$Stub$Proxy.setServiceForeground(IActivityManager.java:6864)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at android.app.Service.startForeground(Service.java:781)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at com.example.easytdlib.service.CallListenerService.onCreate(CallListenerService.kt:41)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:5567)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	... 9 more
+05-18 21:38:13.207 E/AndroidRuntime( 2797): Caused by: android.os.RemoteException: Remote stack trace:
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at com.android.server.am.ActiveServices.validateForegroundServiceType(ActiveServices.java:2730)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at com.android.server.am.ActiveServices.setServiceForegroundInnerLocked(ActiveServices.java:2426)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at com.android.server.am.ActiveServices.setServiceForegroundLocked(ActiveServices.java:1780)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at com.android.server.am.ActivityManagerService.setServiceForeground(ActivityManagerService.java:14567)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:3440)
+05-18 21:38:13.207 E/AndroidRuntime( 2797): callee: null 2113/4331
+05-18 21:38:13.207 E/AndroidRuntime( 2797): 
+05-18 21:38:16.529 E/AndroidRuntime( 3219): FATAL EXCEPTION: main
+05-18 21:38:16.529 E/AndroidRuntime( 3219): Process: com.example.easytdlib, PID: 3219
+05-18 21:38:16.529 E/AndroidRuntime( 3219): java.lang.RuntimeException: Unable to create service com.example.easytdlib.service.CallListenerService: java.lang.SecurityException: Starting FGS with type phoneCall callerApp=ProcessRecord{4d6723b 3219:com.example.easytdlib/u0a682} targetSDK=36 requires permissions: all of the permissions allOf=true [android.permission.FOREGROUND_SERVICE_PHONE_CALL] any of the permissions allOf=false [android.permission.MANAGE_OWN_CALLS, android.app.role.DIALER] 
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:5582)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(Unknown Source:0)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2904)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at android.os.Looper.loop(Looper.java:302)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at java.lang.reflect.Method.invoke(Native Method)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): Caused by: java.lang.SecurityException: Starting FGS with type phoneCall callerApp=ProcessRecord{4d6723b 3219:com.example.easytdlib/u0a682} targetSDK=36 requires permissions: all of the permissions allOf=true [android.permission.FOREGROUND_SERVICE_PHONE_CALL] any of the permissions allOf=false [android.permission.MANAGE_OWN_CALLS, android.app.role.DIALER] 
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3098)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at android.os.Parcel.createException(Parcel.java:3082)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at android.os.Parcel.readException(Parcel.java:3065)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at android.os.Parcel.readException(Parcel.java:3007)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at android.app.IActivityManager$Stub$Proxy.setServiceForeground(IActivityManager.java:6864)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at android.app.Service.startForeground(Service.java:781)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at com.example.easytdlib.service.CallListenerService.onCreate(CallListenerService.kt:41)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:5567)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	... 9 more
+05-18 21:38:16.529 E/AndroidRuntime( 3219): Caused by: android.os.RemoteException: Remote stack trace:
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at com.android.server.am.ActiveServices.validateForegroundServiceType(ActiveServices.java:2730)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at com.android.server.am.ActiveServices.setServiceForegroundInnerLocked(ActiveServices.java:2426)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at com.android.server.am.ActiveServices.setServiceForegroundLocked(ActiveServices.java:1780)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at com.android.server.am.ActivityManagerService.setServiceForeground(ActivityManagerService.java:14567)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:3440)
+05-18 21:38:16.529 E/AndroidRuntime( 3219): callee: null 2113/4978
+05-18 21:38:16.529 E/AndroidRuntime( 3219): 
+05-18 21:38:28.736 E/AndroidRuntime( 3575): FATAL EXCEPTION: main
+05-18 21:38:28.736 E/AndroidRuntime( 3575): Process: com.example.easytdlib, PID: 3575
+05-18 21:38:28.736 E/AndroidRuntime( 3575): java.lang.RuntimeException: Unable to create service com.example.easytdlib.service.CallListenerService: java.lang.SecurityException: Starting FGS with type phoneCall callerApp=ProcessRecord{501c7a0 3575:com.example.easytdlib/u0a682} targetSDK=36 requires permissions: all of the permissions allOf=true [android.permission.FOREGROUND_SERVICE_PHONE_CALL] any of the permissions allOf=false [android.permission.MANAGE_OWN_CALLS, android.app.role.DIALER] 
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:5582)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(Unknown Source:0)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2904)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at android.os.Looper.loop(Looper.java:302)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at java.lang.reflect.Method.invoke(Native Method)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): Caused by: java.lang.SecurityException: Starting FGS with type phoneCall callerApp=ProcessRecord{501c7a0 3575:com.example.easytdlib/u0a682} targetSDK=36 requires permissions: all of the permissions allOf=true [android.permission.FOREGROUND_SERVICE_PHONE_CALL] any of the permissions allOf=false [android.permission.MANAGE_OWN_CALLS, android.app.role.DIALER] 
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3098)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at android.os.Parcel.createException(Parcel.java:3082)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at android.os.Parcel.readException(Parcel.java:3065)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at android.os.Parcel.readException(Parcel.java:3007)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at android.app.IActivityManager$Stub$Proxy.setServiceForeground(IActivityManager.java:6864)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at android.app.Service.startForeground(Service.java:781)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at com.example.easytdlib.service.CallListenerService.onCreate(CallListenerService.kt:41)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:5567)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	... 9 more
+05-18 21:38:28.736 E/AndroidRuntime( 3575): Caused by: android.os.RemoteException: Remote stack trace:
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at com.android.server.am.ActiveServices.validateForegroundServiceType(ActiveServices.java:2730)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at com.android.server.am.ActiveServices.setServiceForegroundInnerLocked(ActiveServices.java:2426)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at com.android.server.am.ActiveServices.setServiceForegroundLocked(ActiveServices.java:1780)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at com.android.server.am.ActivityManagerService.setServiceForeground(ActivityManagerService.java:14567)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:3440)
+05-18 21:38:28.736 E/AndroidRuntime( 3575): callee: null 2113/4978
+05-18 21:38:28.736 E/AndroidRuntime( 3575): 
+05-18 21:41:32.806 E/AndroidRuntime( 6595): FATAL EXCEPTION: main
+05-18 21:41:32.806 E/AndroidRuntime( 6595): Process: com.example.easytdlib, PID: 6595
+05-18 21:41:32.806 E/AndroidRuntime( 6595): java.lang.RuntimeException: Unable to create service com.example.easytdlib.service.CallListenerService: java.lang.SecurityException: Starting FGS with type phoneCall callerApp=ProcessRecord{573635a 6595:com.example.easytdlib/u0a682} targetSDK=36 requires permissions: all of the permissions allOf=true [android.permission.FOREGROUND_SERVICE_PHONE_CALL] any of the permissions allOf=false [android.permission.MANAGE_OWN_CALLS, android.app.role.DIALER] 
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:5582)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(Unknown Source:0)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2904)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at android.os.Looper.loop(Looper.java:302)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at java.lang.reflect.Method.invoke(Native Method)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): Caused by: java.lang.SecurityException: Starting FGS with type phoneCall callerApp=ProcessRecord{573635a 6595:com.example.easytdlib/u0a682} targetSDK=36 requires permissions: all of the permissions allOf=true [android.permission.FOREGROUND_SERVICE_PHONE_CALL] any of the permissions allOf=false [android.permission.MANAGE_OWN_CALLS, android.app.role.DIALER] 
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3098)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at android.os.Parcel.createException(Parcel.java:3082)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at android.os.Parcel.readException(Parcel.java:3065)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at android.os.Parcel.readException(Parcel.java:3007)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at android.app.IActivityManager$Stub$Proxy.setServiceForeground(IActivityManager.java:6864)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at android.app.Service.startForeground(Service.java:781)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at com.example.easytdlib.service.CallListenerService.onCreate(CallListenerService.kt:41)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:5567)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	... 9 more
+05-18 21:41:32.806 E/AndroidRuntime( 6595): Caused by: android.os.RemoteException: Remote stack trace:
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at com.android.server.am.ActiveServices.validateForegroundServiceType(ActiveServices.java:2730)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at com.android.server.am.ActiveServices.setServiceForegroundInnerLocked(ActiveServices.java:2426)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at com.android.server.am.ActiveServices.setServiceForegroundLocked(ActiveServices.java:1780)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at com.android.server.am.ActivityManagerService.setServiceForeground(ActivityManagerService.java:14567)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:3440)
+05-18 21:41:32.806 E/AndroidRuntime( 6595): callee: null 2113/4331
+05-18 21:41:32.806 E/AndroidRuntime( 6595): 
+05-19 06:30:22.570 E/AndroidRuntime(24636): FATAL EXCEPTION: main
+05-19 06:30:22.570 E/AndroidRuntime(24636): Process: com.example.easytdlib, PID: 24636
+05-19 06:30:22.570 E/AndroidRuntime(24636): java.lang.RuntimeException: Unable to create service com.example.easytdlib.service.CallListenerService: java.lang.SecurityException: Starting FGS with type phoneCall callerApp=ProcessRecord{91a85f5 24636:com.example.easytdlib/u0a682} targetSDK=36 requires permissions: all of the permissions allOf=true [android.permission.FOREGROUND_SERVICE_PHONE_CALL] any of the permissions allOf=false [android.permission.MANAGE_OWN_CALLS, android.app.role.DIALER] 
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:5582)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(Unknown Source:0)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2904)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at android.os.Looper.loop(Looper.java:302)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at java.lang.reflect.Method.invoke(Native Method)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-19 06:30:22.570 E/AndroidRuntime(24636): Caused by: java.lang.SecurityException: Starting FGS with type phoneCall callerApp=ProcessRecord{91a85f5 24636:com.example.easytdlib/u0a682} targetSDK=36 requires permissions: all of the permissions allOf=true [android.permission.FOREGROUND_SERVICE_PHONE_CALL] any of the permissions allOf=false [android.permission.MANAGE_OWN_CALLS, android.app.role.DIALER] 
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3098)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at android.os.Parcel.createException(Parcel.java:3082)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at android.os.Parcel.readException(Parcel.java:3065)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at android.os.Parcel.readException(Parcel.java:3007)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at android.app.IActivityManager$Stub$Proxy.setServiceForeground(IActivityManager.java:6864)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at android.app.Service.startForeground(Service.java:781)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at com.example.easytdlib.service.CallListenerService.onCreate(CallListenerService.kt:41)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:5567)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	... 9 more
+05-19 06:30:22.570 E/AndroidRuntime(24636): Caused by: android.os.RemoteException: Remote stack trace:
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at com.android.server.am.ActiveServices.validateForegroundServiceType(ActiveServices.java:2730)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at com.android.server.am.ActiveServices.setServiceForegroundInnerLocked(ActiveServices.java:2426)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at com.android.server.am.ActiveServices.setServiceForegroundLocked(ActiveServices.java:1780)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at com.android.server.am.ActivityManagerService.setServiceForeground(ActivityManagerService.java:14567)
+05-19 06:30:22.570 E/AndroidRuntime(24636): 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:3440)
+05-19 06:30:22.570 E/AndroidRuntime(24636): callee: null 2113/4331
+05-19 06:30:22.570 E/AndroidRuntime(24636): 
+05-19 15:57:01.870 E/AndroidRuntime(22732): FATAL EXCEPTION: main
+05-19 15:57:01.870 E/AndroidRuntime(22732): Process: com.example.easytdlib, PID: 22732
+05-19 15:57:01.870 E/AndroidRuntime(22732): android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{92db3f6 u0 com.example.easytdlib/.service.CallListenerService}
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2712)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2683)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(Unknown Source:0)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3009)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.os.Looper.loop(Looper.java:302)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at java.lang.reflect.Method.invoke(Native Method)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-19 15:57:01.870 E/AndroidRuntime(22732): Caused by: android.app.StackTrace: Last startServiceCommon() call for this service was made here
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2088)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2042)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at com.example.easytdlib.ui.screens.MainScreenKt.SettingsTab$lambda$97$lambda$92$lambda$89$lambda$88(MainScreen.kt:503)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at com.example.easytdlib.ui.screens.MainScreenKt$$ExternalSyntheticLambda26.invoke(D8$$SyntheticClass:0)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at androidx.compose.foundation.ClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1009)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:436)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:275)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:171)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:118)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2428)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2378)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:2249)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:792)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:2070)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.app.Activity.dispatchTouchEvent(Activity.java:4610)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:738)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.view.View.dispatchPointerEvent(View.java:16496)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:9299)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:9079)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8413)
+05-19 15:57:01.870 E/AndroidRuntime(22732): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:8630)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:8687)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:11894)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:11798)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:11734)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:12116)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:330)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	at android.os.MessageQueue.nativePollOnce(Native Method)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	at android.os.MessageQueue.next(MessageQueue.java:366)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	at android.os.Looper.loopOnce(Looper.java:164)
+05-19 15:57:01.871 E/AndroidRuntime(22732): 	... 5 more
+05-19 15:57:47.863 E/AndroidRuntime(25759): FATAL EXCEPTION: main
+05-19 15:57:47.863 E/AndroidRuntime(25759): Process: com.example.easytdlib, PID: 25759
+05-19 15:57:47.863 E/AndroidRuntime(25759): android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{a4dba0b u0 com.example.easytdlib/.service.CallListenerService}
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2712)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2683)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(Unknown Source:0)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3009)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.os.Looper.loop(Looper.java:302)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at java.lang.reflect.Method.invoke(Native Method)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-19 15:57:47.863 E/AndroidRuntime(25759): Caused by: android.app.StackTrace: Last startServiceCommon() call for this service was made here
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2088)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2042)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at com.example.easytdlib.ui.screens.MainScreenKt.SettingsTab$lambda$97$lambda$92$lambda$89$lambda$88(MainScreen.kt:503)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at com.example.easytdlib.ui.screens.MainScreenKt$$ExternalSyntheticLambda26.invoke(D8$$SyntheticClass:0)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at androidx.compose.foundation.ClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1009)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:436)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:275)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:171)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:118)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2428)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2378)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:2249)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:792)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:2070)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.app.Activity.dispatchTouchEvent(Activity.java:4610)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:738)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.view.View.dispatchPointerEvent(View.java:16496)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:9299)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:9079)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8413)
+05-19 15:57:47.863 E/AndroidRuntime(25759): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:8630)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:8687)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:11894)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:11798)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:11734)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:12116)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:330)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	at android.os.MessageQueue.nativePollOnce(Native Method)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	at android.os.MessageQueue.next(MessageQueue.java:366)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	at android.os.Looper.loopOnce(Looper.java:164)
+05-19 15:57:47.870 E/AndroidRuntime(25759): 	... 5 more
+05-19 16:41:12.543 E/AndroidRuntime( 8186): FATAL EXCEPTION: main
+05-19 16:41:12.543 E/AndroidRuntime( 8186): Process: com.example.easytdlib, PID: 8186
+05-19 16:41:12.543 E/AndroidRuntime( 8186): android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{e889f0d u0 com.example.easytdlib/.service.CallListenerService}
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2712)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2683)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(Unknown Source:0)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3009)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at android.os.Looper.loop(Looper.java:302)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at java.lang.reflect.Method.invoke(Native Method)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): Caused by: android.app.StackTrace: Last startServiceCommon() call for this service was made here
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2088)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2042)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at com.example.easytdlib.MainActivity.permLauncher$lambda$0(MainActivity.kt:36)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at com.example.easytdlib.MainActivity$$ExternalSyntheticLambda1.onActivityResult(D8$$SyntheticClass:0)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at androidx.activity.result.ActivityResultRegistry.dispatchResult(ActivityResultRegistry.kt:335)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at androidx.activity.ComponentActivity$activityResultRegistry$1.onLaunch$lambda$0(ComponentActivity.kt:170)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at androidx.activity.ComponentActivity$activityResultRegistry$1$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at android.os.Handler.handleCallback(Handler.java:996)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	at android.os.Handler.dispatchMessage(Handler.java:110)
+05-19 16:41:12.543 E/AndroidRuntime( 8186): 	... 6 more
+05-19 19:22:20.706 F/libc    (32408): FORTIFY: pthread_mutex_lock called on a destroyed mutex (0x703a992670)
+05-19 19:22:20.714 F/libc    (32408): Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xbc in tid 32519 (TDLib thread), pid 32408 (ample.easytdlib)
+05-20 09:26:37.685 E/AndroidRuntime(14713): FATAL EXCEPTION: main
+05-20 09:26:37.685 E/AndroidRuntime(14713): Process: com.example.easytdlib, PID: 14713
+05-20 09:26:37.685 E/AndroidRuntime(14713): android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{afeffef u0 com.example.easytdlib/.service.CallListenerService}
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2712)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2683)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(Unknown Source:0)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3009)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at android.os.Looper.loop(Looper.java:302)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at java.lang.reflect.Method.invoke(Native Method)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-20 09:26:37.685 E/AndroidRuntime(14713): Caused by: android.app.StackTrace: Last startServiceCommon() call for this service was made here
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2088)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2042)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at com.example.easytdlib.receiver.CallReceiver.onIncomingCall(CallReceiver.kt:78)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at com.example.easytdlib.receiver.CallReceiver.onReceive(CallReceiver.kt:38)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at android.app.ActivityThread.handleReceiver(ActivityThread.java:5359)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at android.app.ActivityThread.-$$Nest$mhandleReceiver(Unknown Source:0)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2896)
+05-20 09:26:37.685 E/AndroidRuntime(14713): 	... 7 more
+05-20 10:26:31.816 E/AndroidRuntime(30539): FATAL EXCEPTION: main
+05-20 10:26:31.816 E/AndroidRuntime(30539): Process: com.example.easytdlib, PID: 30539
+05-20 10:26:31.816 E/AndroidRuntime(30539): android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{2c8fa27 u0 com.example.easytdlib/.service.CallListenerService}
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2712)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2683)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(Unknown Source:0)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3009)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.os.Looper.loop(Looper.java:302)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at java.lang.reflect.Method.invoke(Native Method)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-20 10:26:31.816 E/AndroidRuntime(30539): Caused by: android.app.StackTrace: Last startServiceCommon() call for this service was made here
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2088)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2042)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at com.example.easytdlib.ui.screens.MainScreenKt.SettingsTab$lambda$132$lambda$100$lambda$97$lambda$96(MainScreen.kt:533)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at com.example.easytdlib.ui.screens.MainScreenKt$$ExternalSyntheticLambda32.invoke(D8$$SyntheticClass:0)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at androidx.compose.foundation.ClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1009)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:436)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:275)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:171)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:118)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2428)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2378)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:2249)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:792)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:2070)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.app.Activity.dispatchTouchEvent(Activity.java:4610)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:738)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.view.View.dispatchPointerEvent(View.java:16496)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:9299)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:9079)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8413)
+05-20 10:26:31.816 E/AndroidRuntime(30539): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:8630)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:8687)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:11894)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:11798)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:11734)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:12116)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:330)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	at android.os.MessageQueue.nativePollOnce(Native Method)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	at android.os.MessageQueue.next(MessageQueue.java:366)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	at android.os.Looper.loopOnce(Looper.java:164)
+05-20 10:26:31.818 E/AndroidRuntime(30539): 	... 5 more
+05-20 11:00:38.361 E/AndroidRuntime( 4666): FATAL EXCEPTION: main
+05-20 11:00:38.361 E/AndroidRuntime( 4666): Process: com.example.easytdlib, PID: 4666
+05-20 11:00:38.361 E/AndroidRuntime( 4666): android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{82b8af1 u0 com.example.easytdlib/.service.CallListenerService}
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2712)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2683)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(Unknown Source:0)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3009)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at android.os.Looper.loop(Looper.java:302)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at java.lang.reflect.Method.invoke(Native Method)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): Caused by: android.app.StackTrace: Last startServiceCommon() call for this service was made here
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2088)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2042)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at com.example.easytdlib.MainActivity.permLauncher$lambda$0(MainActivity.kt:37)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at com.example.easytdlib.MainActivity$$ExternalSyntheticLambda2.onActivityResult(D8$$SyntheticClass:0)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at androidx.activity.result.ActivityResultRegistry.dispatchResult(ActivityResultRegistry.kt:335)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at androidx.activity.ComponentActivity$activityResultRegistry$1.onLaunch$lambda$0(ComponentActivity.kt:170)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at androidx.activity.ComponentActivity$activityResultRegistry$1$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at android.os.Handler.handleCallback(Handler.java:996)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	at android.os.Handler.dispatchMessage(Handler.java:110)
+05-20 11:00:38.361 E/AndroidRuntime( 4666): 	... 6 more
+05-20 15:59:26.849 E/AndroidRuntime( 9123): FATAL EXCEPTION: main
+05-20 15:59:26.849 E/AndroidRuntime( 9123): Process: com.example.easytdlib, PID: 9123
+05-20 15:59:26.849 E/AndroidRuntime( 9123): android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{bea7971 u0 com.example.easytdlib/.service.CallListenerService}
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2712)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2683)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(Unknown Source:0)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3009)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at android.os.Looper.loop(Looper.java:302)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at java.lang.reflect.Method.invoke(Native Method)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): Caused by: android.app.StackTrace: Last startServiceCommon() call for this service was made here
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2088)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2042)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at com.example.easytdlib.receiver.CallReceiver.onIncomingCall(CallReceiver.kt:78)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at com.example.easytdlib.receiver.CallReceiver.onReceive(CallReceiver.kt:38)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at android.app.ActivityThread.handleReceiver(ActivityThread.java:5359)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at android.app.ActivityThread.-$$Nest$mhandleReceiver(Unknown Source:0)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2896)
+05-20 15:59:26.849 E/AndroidRuntime( 9123): 	... 7 more
+05-20 17:21:56.982 E/AndroidRuntime( 6704): FATAL EXCEPTION: main
+05-20 17:21:56.982 E/AndroidRuntime( 6704): Process: com.example.easytdlib, PID: 6704
+05-20 17:21:56.982 E/AndroidRuntime( 6704): android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{ee1280a u0 com.example.easytdlib/.service.CallListenerService}
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2712)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2683)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(Unknown Source:0)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3009)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at android.os.Looper.loop(Looper.java:302)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at java.lang.reflect.Method.invoke(Native Method)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): Caused by: android.app.StackTrace: Last startServiceCommon() call for this service was made here
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2088)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2042)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at com.example.easytdlib.receiver.CallReceiver.onIncomingCall(CallReceiver.kt:78)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at com.example.easytdlib.receiver.CallReceiver.onReceive(CallReceiver.kt:38)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at android.app.ActivityThread.handleReceiver(ActivityThread.java:5359)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at android.app.ActivityThread.-$$Nest$mhandleReceiver(Unknown Source:0)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2896)
+05-20 17:21:56.982 E/AndroidRuntime( 6704): 	... 7 more
+05-21 15:15:04.297 E/AndroidRuntime(16575): FATAL EXCEPTION: main
+05-21 15:15:04.297 E/AndroidRuntime(16575): Process: com.example.easytdlib, PID: 16575
+05-21 15:15:04.297 E/AndroidRuntime(16575): android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{f891fcf u0 com.example.easytdlib/.service.CallListenerService}
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2712)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2683)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(Unknown Source:0)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3009)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.os.Looper.loop(Looper.java:302)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at java.lang.reflect.Method.invoke(Native Method)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-21 15:15:04.297 E/AndroidRuntime(16575): Caused by: android.app.StackTrace: Last startServiceCommon() call for this service was made here
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2088)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2042)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at androidx.core.content.ContextCompat$Api26Impl.startForegroundService(ContextCompat.java:1124)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at androidx.core.content.ContextCompat.startForegroundService(ContextCompat.java:704)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at com.example.easytdlib.ui.screens.MainScreenKt.MainScreen$lambda$14$lambda$13$lambda$8$lambda$7(MainScreen.kt:84)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at com.example.easytdlib.ui.screens.MainScreenKt$$ExternalSyntheticLambda29.invoke(D8$$SyntheticClass:0)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at androidx.compose.foundation.ClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1009)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:436)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:275)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:171)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:118)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2428)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2378)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:2249)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:792)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:2070)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.app.Activity.dispatchTouchEvent(Activity.java:4610)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:738)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.view.View.dispatchPointerEvent(View.java:16496)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:9299)
+05-21 15:15:04.297 E/AndroidRuntime(16575): 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:9079)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8413)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:8630)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:8687)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:11894)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:11798)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:11734)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:12116)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:330)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.os.MessageQueue.nativePollOnce(Native Method)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.os.MessageQueue.next(MessageQueue.java:366)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	at android.os.Looper.loopOnce(Looper.java:164)
+05-21 15:15:04.299 E/AndroidRuntime(16575): 	... 5 more
+05-21 15:15:46.269 E/AndroidRuntime(17312): FATAL EXCEPTION: main
+05-21 15:15:46.269 E/AndroidRuntime(17312): Process: com.example.easytdlib, PID: 17312
+05-21 15:15:46.269 E/AndroidRuntime(17312): android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{1c4668b u0 com.example.easytdlib/.service.CallListenerService}
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2712)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2683)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(Unknown Source:0)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3009)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.os.Looper.loop(Looper.java:302)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at java.lang.reflect.Method.invoke(Native Method)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-21 15:15:46.269 E/AndroidRuntime(17312): Caused by: android.app.StackTrace: Last startServiceCommon() call for this service was made here
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2088)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2042)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at androidx.core.content.ContextCompat$Api26Impl.startForegroundService(ContextCompat.java:1124)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at androidx.core.content.ContextCompat.startForegroundService(ContextCompat.java:704)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at com.example.easytdlib.ui.screens.MainScreenKt.MainScreen$lambda$14$lambda$13$lambda$8$lambda$7(MainScreen.kt:84)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at com.example.easytdlib.ui.screens.MainScreenKt$$ExternalSyntheticLambda29.invoke(D8$$SyntheticClass:0)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at androidx.compose.foundation.ClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1009)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:436)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:275)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:171)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:118)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2428)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2378)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:2249)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:792)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:2070)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.app.Activity.dispatchTouchEvent(Activity.java:4610)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:738)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.view.View.dispatchPointerEvent(View.java:16496)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:9299)
+05-21 15:15:46.269 E/AndroidRuntime(17312): 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:9079)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8413)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:8630)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:8687)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:11894)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:11798)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:11734)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:12116)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:330)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.os.MessageQueue.nativePollOnce(Native Method)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.os.MessageQueue.next(MessageQueue.java:366)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	at android.os.Looper.loopOnce(Looper.java:164)
+05-21 15:15:46.270 E/AndroidRuntime(17312): 	... 5 more
+05-21 15:16:32.792 E/AndroidRuntime(18337): FATAL EXCEPTION: main
+05-21 15:16:32.792 E/AndroidRuntime(18337): Process: com.example.easytdlib, PID: 18337
+05-21 15:16:32.792 E/AndroidRuntime(18337): android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{4b77436 u0 com.example.easytdlib/.service.CallListenerService}
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2712)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2683)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(Unknown Source:0)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3009)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.os.Looper.loop(Looper.java:302)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at java.lang.reflect.Method.invoke(Native Method)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-21 15:16:32.792 E/AndroidRuntime(18337): Caused by: android.app.StackTrace: Last startServiceCommon() call for this service was made here
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2088)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2042)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at androidx.core.content.ContextCompat$Api26Impl.startForegroundService(ContextCompat.java:1124)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at androidx.core.content.ContextCompat.startForegroundService(ContextCompat.java:704)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at com.example.easytdlib.ui.screens.MainScreenKt.MainScreen$lambda$14$lambda$13$lambda$8$lambda$7(MainScreen.kt:84)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at com.example.easytdlib.ui.screens.MainScreenKt$$ExternalSyntheticLambda29.invoke(D8$$SyntheticClass:0)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at androidx.compose.foundation.ClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1009)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:436)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:275)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:171)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:118)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2428)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2378)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:2249)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:792)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:2070)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.app.Activity.dispatchTouchEvent(Activity.java:4610)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:738)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.view.View.dispatchPointerEvent(View.java:16496)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:9299)
+05-21 15:16:32.792 E/AndroidRuntime(18337): 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:9079)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8413)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:8630)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:8687)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:11894)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:11798)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:11734)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:12116)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:330)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.os.MessageQueue.nativePollOnce(Native Method)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.os.MessageQueue.next(MessageQueue.java:366)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	at android.os.Looper.loopOnce(Looper.java:164)
+05-21 15:16:32.794 E/AndroidRuntime(18337): 	... 5 more
+05-21 15:17:32.369 E/AndroidRuntime(19176): FATAL EXCEPTION: main
+05-21 15:17:32.369 E/AndroidRuntime(19176): Process: com.example.easytdlib, PID: 19176
+05-21 15:17:32.369 E/AndroidRuntime(19176): android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{c8008be u0 com.example.easytdlib/.service.CallListenerService}
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2712)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2683)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(Unknown Source:0)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3009)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.os.Looper.loop(Looper.java:302)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at java.lang.reflect.Method.invoke(Native Method)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-21 15:17:32.369 E/AndroidRuntime(19176): Caused by: android.app.StackTrace: Last startServiceCommon() call for this service was made here
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2088)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2042)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at androidx.core.content.ContextCompat$Api26Impl.startForegroundService(ContextCompat.java:1124)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at androidx.core.content.ContextCompat.startForegroundService(ContextCompat.java:704)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at com.example.easytdlib.ui.screens.MainScreenKt.MainScreen$lambda$14$lambda$13$lambda$8$lambda$7(MainScreen.kt:84)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at com.example.easytdlib.ui.screens.MainScreenKt$$ExternalSyntheticLambda29.invoke(D8$$SyntheticClass:0)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at androidx.compose.foundation.ClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1009)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:436)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:275)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:171)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:118)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2428)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2378)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:2249)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:792)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:2070)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.app.Activity.dispatchTouchEvent(Activity.java:4610)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:738)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.view.View.dispatchPointerEvent(View.java:16496)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:9299)
+05-21 15:17:32.369 E/AndroidRuntime(19176): 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:9079)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8413)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:8630)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:8687)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:11894)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:11798)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:11734)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:12116)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:330)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.os.MessageQueue.nativePollOnce(Native Method)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.os.MessageQueue.next(MessageQueue.java:366)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	at android.os.Looper.loopOnce(Looper.java:164)
+05-21 15:17:32.371 E/AndroidRuntime(19176): 	... 5 more
+05-21 15:23:12.623 E/AndroidRuntime(22606): FATAL EXCEPTION: main
+05-21 15:23:12.623 E/AndroidRuntime(22606): Process: com.example.easytdlib, PID: 22606
+05-21 15:23:12.623 E/AndroidRuntime(22606): android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{d966a0b u0 com.example.easytdlib/.service.CallListenerService}
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2712)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2683)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(Unknown Source:0)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3009)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.os.Looper.loop(Looper.java:302)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at java.lang.reflect.Method.invoke(Native Method)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-21 15:23:12.623 E/AndroidRuntime(22606): Caused by: android.app.StackTrace: Last startServiceCommon() call for this service was made here
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2088)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2042)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at androidx.core.content.ContextCompat$Api26Impl.startForegroundService(ContextCompat.java:1124)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at androidx.core.content.ContextCompat.startForegroundService(ContextCompat.java:704)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at com.example.easytdlib.ui.screens.MainScreenKt.MainScreen$lambda$14$lambda$13$lambda$8$lambda$7(MainScreen.kt:84)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at com.example.easytdlib.ui.screens.MainScreenKt$$ExternalSyntheticLambda29.invoke(D8$$SyntheticClass:0)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at androidx.compose.foundation.ClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1009)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:436)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:275)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:171)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:118)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2428)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2378)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:2249)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:792)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:2070)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.app.Activity.dispatchTouchEvent(Activity.java:4610)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:738)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.view.View.dispatchPointerEvent(View.java:16496)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:9299)
+05-21 15:23:12.623 E/AndroidRuntime(22606): 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:9079)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8413)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:8630)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:8687)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:11894)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:11798)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:11734)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:12116)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:330)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.os.MessageQueue.nativePollOnce(Native Method)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.os.MessageQueue.next(MessageQueue.java:366)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	at android.os.Looper.loopOnce(Looper.java:164)
+05-21 15:23:12.624 E/AndroidRuntime(22606): 	... 5 more
+05-21 15:24:06.495 E/AndroidRuntime(23467): FATAL EXCEPTION: main
+05-21 15:24:06.495 E/AndroidRuntime(23467): Process: com.example.easytdlib, PID: 23467
+05-21 15:24:06.495 E/AndroidRuntime(23467): android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{35e7bac u0 com.example.easytdlib/.service.CallListenerService}
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2712)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2683)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(Unknown Source:0)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3009)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.os.Looper.loop(Looper.java:302)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at java.lang.reflect.Method.invoke(Native Method)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-21 15:24:06.495 E/AndroidRuntime(23467): Caused by: android.app.StackTrace: Last startServiceCommon() call for this service was made here
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2088)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2042)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at androidx.core.content.ContextCompat$Api26Impl.startForegroundService(ContextCompat.java:1124)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at androidx.core.content.ContextCompat.startForegroundService(ContextCompat.java:704)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at com.example.easytdlib.ui.screens.MainScreenKt.MainScreen$lambda$14$lambda$13$lambda$8$lambda$7(MainScreen.kt:84)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at com.example.easytdlib.ui.screens.MainScreenKt$$ExternalSyntheticLambda29.invoke(D8$$SyntheticClass:0)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at androidx.compose.foundation.ClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1009)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:436)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:275)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:171)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:118)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2428)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2378)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:2249)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:792)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:2070)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.app.Activity.dispatchTouchEvent(Activity.java:4610)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:738)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.view.View.dispatchPointerEvent(View.java:16496)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:9299)
+05-21 15:24:06.495 E/AndroidRuntime(23467): 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:9079)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8413)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:8630)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:8687)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:11894)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:11798)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:11734)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:12116)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:330)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.os.MessageQueue.nativePollOnce(Native Method)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.os.MessageQueue.next(MessageQueue.java:366)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	at android.os.Looper.loopOnce(Looper.java:164)
+05-21 15:24:06.497 E/AndroidRuntime(23467): 	... 5 more
+--------- beginning of system
+05-21 15:35:18.982 D/ActivityThread(32604): Attach thread to application
+05-21 15:35:19.066 I/HwActivityThreadImpl(32604): mSocketName: 79eb3ef3-6af2-40a2-8b87-1081f8f5a598
+05-21 15:35:19.067 I/HwActivityThreadImpl(32604): initPreloadedSocked end mPreloadStatus 2
+05-21 15:35:19.075 I/HwActivityThreadImpl(32604): before connect app.socketName:79eb3ef3-6af2-40a2-8b87-1081f8f5a598
+05-21 15:35:19.275 E/HwActivityThreadImpl(32604): connect Error.
+05-21 15:35:19.276 I/HwActivityThreadImpl(32604): connectContinuePreload end mPreloadStatus 3
+05-21 15:35:19.381 I/ActivityThread(32604): Init compatible state: true
+05-21 15:35:20.151 I/ActivityThread(32604): finishPreloaded preloadStatus 3
+05-21 15:35:20.151 I/ActivityThread(32604): finishPreloaded end preloadStatus 3
+05-21 15:35:20.153 V/ActivityThread(32604): Handling launch of ActivityRecord{23c03ab token=android.os.BinderProxy@61611fa {com.example.easytdlib/com.example.easytdlib.MainActivity}}
+05-21 15:35:20.206 V/ActivityThread(32604): callActivityOnCreate
+05-21 15:35:20.310 I/ActivityThread(32604): add activity client record, r= ActivityRecord{23c03ab token=android.os.BinderProxy@61611fa {com.example.easytdlib/com.example.easytdlib.MainActivity}} token= android.os.BinderProxy@61611fa
+05-21 15:35:21.551 I/HwForceDarkManager(32604): setAllowedHwForceDark:false package:com.example.easytdlib mCurrProcessState:0 mIsPackageNameChange:false hwForceDarkState:0 isViewAllowedForceDark:true isLastHonorForceDark:false
+05-21 15:35:21.648 D/RtgSched(32604): resetRtgSchedHandle failed enable:1
+05-21 15:35:21.694 I/VRI[MainActivity](32604): send MSG_WINDOW_FOCUS_CHANGED msg
+05-21 15:35:21.721 D/RtgSched(32604): resetRtgSchedHandle failed enable:1
+05-21 15:35:22.996 W/HwApsManager(32604): HwApsManagerService, registerCallback, start !
+05-21 15:35:28.385 D/RtgSched(32604): resetRtgSchedHandle failed enable:0
+05-21 15:35:28.637 I/VRI[MainActivity](32604): send MSG_WINDOW_FOCUS_CHANGED msg
+05-21 15:35:28.638 I/ViewRootImpl(32604): focus window changed, set pointer icon to default
+05-21 15:35:29.803 D/RtgSched(32604): resetRtgSchedHandle failed enable:1
+05-21 15:35:29.840 I/VRI[MainActivity](32604): send MSG_WINDOW_FOCUS_CHANGED msg
+05-21 15:35:36.199 D/RtgSched(32604): resetRtgSchedHandle failed enable:0
+05-21 15:35:36.272 I/VRI[MainActivity](32604): send MSG_WINDOW_FOCUS_CHANGED msg
+05-21 15:35:39.451 D/ActivityThread(32604): Won't deliver top position change in state=4
+05-21 15:35:39.458 D/RtgSched(32604): resetRtgSchedHandle failed enable:1
+05-21 15:35:39.496 I/VRI[MainActivity](32604): send MSG_WINDOW_FOCUS_CHANGED msg
+05-21 15:35:44.436 D/ActivityThread( 1612): Attach thread to application
+05-21 15:35:44.728 I/ActivityThread( 1612): Init compatible state: true
+05-21 15:35:45.504 I/ActivityThread( 1612): finishPreloaded preloadStatus 0
+05-21 15:35:45.505 V/ActivityThread( 1612): Handling launch of ActivityRecord{23c03ab token=android.os.BinderProxy@61611fa {com.example.easytdlib/com.example.easytdlib.MainActivity}}
+05-21 15:35:45.557 V/ActivityThread( 1612): callActivityOnCreate
+05-21 15:35:45.677 I/ActivityThread( 1612): add activity client record, r= ActivityRecord{23c03ab token=android.os.BinderProxy@61611fa {com.example.easytdlib/com.example.easytdlib.MainActivity}} token= android.os.BinderProxy@61611fa
+05-21 15:35:46.897 I/HwForceDarkManager( 1612): setAllowedHwForceDark:false package:com.example.easytdlib mCurrProcessState:0 mIsPackageNameChange:false hwForceDarkState:0 isViewAllowedForceDark:true isLastHonorForceDark:false
+05-21 15:35:46.995 D/RtgSched( 1612): resetRtgSchedHandle failed enable:1
+05-21 15:35:47.037 I/VRI[MainActivity]( 1612): send MSG_WINDOW_FOCUS_CHANGED msg
+05-21 15:35:47.068 D/RtgSched( 1612): resetRtgSchedHandle failed enable:1
+05-21 15:35:49.487 W/HwApsManager( 1612): HwApsManagerService, registerCallback, start !
+05-21 15:36:03.072 I/HwForceDarkManager( 1612): setAllowedHwForceDark:false package:com.example.easytdlib mCurrProcessState:0 mIsPackageNameChange:false hwForceDarkState:0 isViewAllowedForceDark:true isLastHonorForceDark:false
+05-21 15:36:05.799 I/VRI[]   ( 1612): dispatchDetachedFromWindow in doDie
+05-21 15:36:12.474 I/HwForceDarkManager( 1612): setAllowedHwForceDark:false package:com.example.easytdlib mCurrProcessState:0 mIsPackageNameChange:false hwForceDarkState:0 isViewAllowedForceDark:true isLastHonorForceDark:false
+--------- beginning of main
+05-21 15:36:14.140 I/BufferQueueProducer( 1612): [VRI[]#2(BLAST Consumer)2](id:64c00000002,api:1,p:1612,c:1612) disconnect: api 1
+05-21 15:36:14.141 W/WindowOnBackDispatcher( 1612): sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda20@ffd8a6b
+05-21 15:36:14.141 I/VRI[]   ( 1612): dispatchDetachedFromWindow in doDie
+05-21 15:36:14.141 I/SurfaceControl( 1612): nativeRelease 0xb4000072015454f0 count: 3 name: #59615
+05-21 15:36:14.141 I/BufferQueueConsumer( 1612): [VRI[]#2(BLAST Consumer)2](id:64c00000002,api:0,p:-1,c:1612) disconnect
+05-21 15:36:14.756 I/HiTouch_PressGestureDetector( 1612): checkDoublePointerLimit:xPoss,yPoss:867,223
+05-21 15:36:14.797 W/HiTouch_PressGestureDetector( 1612): action:Up,touchSlop:24,interrupted:false
+05-21 15:36:15.886 I/HiTouch_PressGestureDetector( 1612): checkDoublePointerLimit:xPoss,yPoss:642,635
+05-21 15:36:15.947 W/HiTouch_PressGestureDetector( 1612): [HiTouch Stop]checkDoublePointerMove:pointerId:0,pointerIndex:0 is move:xDiff,yDiff:4,34
+05-21 15:36:16.190 W/HiTouch_PressGestureDetector( 1612): action:Up,touchSlop:24,interrupted:true
+05-21 15:36:17.851 I/HiTouch_PressGestureDetector( 1612): checkDoublePointerLimit:xPoss,yPoss:754,2065
+05-21 15:36:17.904 W/HiTouch_PressGestureDetector( 1612): action:Up,touchSlop:24,interrupted:false
+05-21 15:36:19.156 I/HiTouch_PressGestureDetector( 1612): checkDoublePointerLimit:xPoss,yPoss:795,1366
+05-21 15:36:19.183 W/HiTouch_PressGestureDetector( 1612): [HiTouch Stop]checkDoublePointerMove:pointerId:0,pointerIndex:0 is move:xDiff,yDiff:38,194
+05-21 15:36:19.230 W/HiTouch_PressGestureDetector( 1612): action:Up,touchSlop:24,interrupted:true
+05-21 15:36:20.258 I/HiTouch_PressGestureDetector( 1612): checkDoublePointerLimit:xPoss,yPoss:805,2044
+05-21 15:36:20.274 W/HiTouch_PressGestureDetector( 1612): action:Up,touchSlop:24,interrupted:false
+05-21 15:36:21.042 I/HiTouch_PressGestureDetector( 1612): checkDoublePointerLimit:xPoss,yPoss:758,1655
+05-21 15:36:21.060 W/HiTouch_PressGestureDetector( 1612): [HiTouch Stop]checkDoublePointerMove:pointerId:0,pointerIndex:0 is move:xDiff,yDiff:1,79
+05-21 15:36:21.145 I/SurfaceControl( 1612): ~SurfaceControl 0xb40000720154cf70 #59609
+05-21 15:36:21.146 I/SurfaceControl( 1612): ~SurfaceControl 0xb4000072015454f0 #59615
+05-21 15:36:21.161 W/HiTouch_PressGestureDetector( 1612): action:Up,touchSlop:24,interrupted:true
+05-21 15:36:21.879 I/HiTouch_PressGestureDetector( 1612): checkDoublePointerLimit:xPoss,yPoss:805,1281
+05-21 15:36:21.895 W/HiTouch_PressGestureDetector( 1612): [HiTouch Stop]checkDoublePointerMove:pointerId:0,pointerIndex:0 is move:xDiff,yDiff:34,107
+05-21 15:36:21.943 W/HiTouch_PressGestureDetector( 1612): action:Up,touchSlop:24,interrupted:true
+05-21 15:36:25.340 I/HiTouch_PressGestureDetector( 1612): checkDoublePointerLimit:xPoss,yPoss:843,1353
+05-21 15:36:25.376 W/HiTouch_PressGestureDetector( 1612): [HiTouch Stop]checkDoublePointerMove:pointerId:0,pointerIndex:0 is move:xDiff,yDiff:14,25
+05-21 15:36:25.527 W/HiTouch_PressGestureDetector( 1612): action:Up,touchSlop:24,interrupted:true
+05-21 15:36:32.583 D/AndroidRuntime( 1612): Shutting down VM
+05-21 15:36:32.599 E/AndroidRuntime( 1612): FATAL EXCEPTION: main
+05-21 15:36:32.599 E/AndroidRuntime( 1612): Process: com.example.easytdlib, PID: 1612
+05-21 15:36:32.599 E/AndroidRuntime( 1612): android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{c615015 u0 com.example.easytdlib/.service.CallListenerService}
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2712)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2683)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(Unknown Source:0)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3009)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.os.Looper.loop(Looper.java:302)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at java.lang.reflect.Method.invoke(Native Method)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): Caused by: android.app.StackTrace: Last startServiceCommon() call for this service was made here
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2088)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2042)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:830)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at androidx.core.content.ContextCompat$Api26Impl.startForegroundService(ContextCompat.java:1124)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at androidx.core.content.ContextCompat.startForegroundService(ContextCompat.java:704)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at com.example.easytdlib.ui.screens.MainScreenKt.MainScreen$lambda$14$lambda$13$lambda$8$lambda$7(MainScreen.kt:85)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at com.example.easytdlib.ui.screens.MainScreenKt$$ExternalSyntheticLambda29.invoke(D8$$SyntheticClass:0)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at androidx.compose.foundation.ClickableNode.onPointerEvent-H0pRuoY(Clickable.kt:1009)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:436)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at androidx.compose.ui.input.pointer.Node.dispatchMainEventPass(HitPathTracker.kt:422)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at androidx.compose.ui.input.pointer.NodeParent.dispatchMainEventPass(HitPathTracker.kt:275)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at androidx.compose.ui.input.pointer.HitPathTracker.dispatchChanges(HitPathTracker.kt:171)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at androidx.compose.ui.input.pointer.PointerInputEventProcessor.process-BIzXfog(PointerInputEventProcessor.kt:118)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at androidx.compose.ui.platform.AndroidComposeView.sendMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2428)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at androidx.compose.ui.platform.AndroidComposeView.handleMotionEvent-8iAsVTc(AndroidComposeView.android.kt:2378)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at androidx.compose.ui.platform.AndroidComposeView.dispatchTouchEvent(AndroidComposeView.android.kt:2249)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.view.ViewGroup.dispatchTransformedTouchEvent(ViewGroup.java:3322)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.view.ViewGroup.dispatchTouchEvent(ViewGroup.java:2990)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at com.android.internal.policy.DecorView.superDispatchTouchEvent(DecorView.java:792)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at com.android.internal.policy.PhoneWindow.superDispatchTouchEvent(PhoneWindow.java:2070)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.app.Activity.dispatchTouchEvent(Activity.java:4610)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at com.android.internal.policy.DecorView.dispatchTouchEvent(DecorView.java:738)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.view.View.dispatchPointerEvent(View.java:16496)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl$ViewPostImeInputStage.processPointerEvent(ViewRootImpl.java:9299)
+05-21 15:36:32.599 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl$ViewPostImeInputStage.onProcess(ViewRootImpl.java:9079)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8413)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl$AsyncInputStage.forward(ViewRootImpl.java:8630)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl$AsyncInputStage.apply(ViewRootImpl.java:8687)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl$InputStage.onDeliverToNext(ViewRootImpl.java:8486)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl$InputStage.forward(ViewRootImpl.java:8452)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl$InputStage.apply(ViewRootImpl.java:8460)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl$InputStage.deliver(ViewRootImpl.java:8433)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl.deliverInputEvent(ViewRootImpl.java:11894)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl.doProcessInputEvents(ViewRootImpl.java:11798)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl.enqueueInputEvent(ViewRootImpl.java:11734)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl$WindowInputEventReceiver.onInputEvent(ViewRootImpl.java:12116)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.InputEventReceiver.dispatchInputEvent(InputEventReceiver.java:330)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.InputEventReceiver.nativeConsumeBatchedInputEvents(Native Method)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.InputEventReceiver.consumeBatchedInputEvents(InputEventReceiver.java:301)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl.doConsumeBatchedInput(ViewRootImpl.java:12031)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.ViewRootImpl$ConsumeBatchedInputRunnable.run(ViewRootImpl.java:12308)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:2189)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:2198)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.Choreographer.doCallbacks(Choreographer.java:1368)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.Choreographer.doFrame(Choreographer.java:1204)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:2116)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.os.Handler.handleCallback(Handler.java:996)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	at android.os.Handler.dispatchMessage(Handler.java:110)
+05-21 15:36:32.603 E/AndroidRuntime( 1612): 	... 6 more
+05-21 15:36:32.628 I/HiView  ( 1612): Begin report 1002
+05-21 15:36:32.628 I/HiEvent ( 1612): Flatten done: 1002
+05-21 15:36:32.628 I/Process ( 1612): Sending signal. PID: 1612 SIG: 9
+05-21 15:36:35.526 I/ample.easytdlib( 2771): Late-enabling -Xcheck:jni
+05-21 15:36:35.579 I/ample.easytdlib( 2771): Using CollectorTypeCMC GC.
+05-21 15:36:35.603 D/nativeloader( 2771): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+05-21 15:36:35.612 I/ActivityThread( 2771): preloadStatus:1
+05-21 15:36:35.631 D/ActivityThread( 2771): Attach thread to application
+05-21 15:36:35.668 V/HnExtFrameworkFactory( 2771): successes to get AllImpl object and return....
+05-21 15:36:35.677 W/re-initialized>( 2771): type=1400 audit(0.0:827895): avc:  granted  { execute } for  path="/data/data/com.example.easytdlib/code_cache/startup_agents/a82ed9e3-agent.so" dev="dm-23" ino=1203489 scontext=u:r:untrusted_app:s0:c170,c258,c512,c768 tcontext=u:object_r:app_data_file:s0:c170,c258,c512,c768 tclass=file
+05-21 15:36:35.690 D/nativeloader( 2771): Load /data/user/0/com.example.easytdlib/code_cache/startup_agents/a82ed9e3-agent.so using system ns (caller=<unknown>): ok
+05-21 15:36:35.691 V/studio.deploy( 2771): Startup agent attached to VM
+05-21 15:36:35.691 V/studio.deploy( 2771): No existing instrumentation found. Loading instrumentation from instruments-2fd5708c.jar
+05-21 15:36:35.703 W/ample.easytdlib( 2771): hiddenapi: DexFile /data/data/com.example.easytdlib/code_cache/.studio/instruments-2fd5708c.jar is in boot class path but is not in a known location
+05-21 15:36:35.707 V/studio.deploy( 2771): Applying transforms with cached classes
+05-21 15:36:35.716 I/HwActivityThreadImpl( 2771): mSocketName: 90b17a4e-936d-4572-aa73-ee1ed7e1dded
+05-21 15:36:35.716 I/HwActivityThreadImpl( 2771): initPreloadedSocked end mPreloadStatus 2
+05-21 15:36:35.720 I/HwActivityThreadImpl( 2771): before connect app.socketName:90b17a4e-936d-4572-aa73-ee1ed7e1dded
+05-21 15:36:35.921 E/HwActivityThreadImpl( 2771): connect Error.
+05-21 15:36:35.924 I/HwActivityThreadImpl( 2771): connectContinuePreload end mPreloadStatus 3
+05-21 15:36:35.943 W/ample.easytdlib( 2771): Redefining intrinsic method java.lang.Thread java.lang.Thread.currentThread(). This may cause the unexpected use of the original definition of java.lang.Thread java.lang.Thread.currentThread()in methods that have already been compiled.
+05-21 15:36:35.943 W/ample.easytdlib( 2771): Redefining intrinsic method boolean java.lang.Thread.interrupted(). This may cause the unexpected use of the original definition of boolean java.lang.Thread.interrupted()in methods that have already been compiled.
+05-21 15:36:35.948 I/studio.deploy( 2771): Registering DispatchJNI
+05-21 15:36:35.948 I/studio.deploy( 2771): Found com/android/tools/deploy/interpreter/JNI
+05-21 15:36:35.952 D/CompatibilityChangeReporter( 2771): Compat change id reported: 171979766; UID 10682; state: ENABLED
+05-21 15:36:35.953 D/CompatibilityChangeReporter( 2771): Compat change id reported: 242716250; UID 10682; state: ENABLED
+05-21 15:36:35.955 I/Typeface( 2771): setSystemFontMap SharedMemory
+05-21 15:36:35.958 I/Typeface( 2771): setSystemFontMap Typaface
+05-21 15:36:35.959 I/ActivityThread( 2771): Init compatible state: true
+05-21 15:36:35.965 I/ResourcesManager( 2771): applyConfigurationToResources: smallestScreenWidthDp = 360mMaxBounds = Rect(0, 0 - 1080, 2412)
+05-21 15:36:36.641 D/nativeloader( 2771): Configuring clns-4 for other apk /data/app/~~nH6rRDlIIiliCkAPPFRReQ==/com.example.easytdlib-qyCzMsTL4bzTC4vb-lIaAg==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~nH6rRDlIIiliCkAPPFRReQ==/com.example.easytdlib-qyCzMsTL4bzTC4vb-lIaAg==/lib/arm64:/data/app/~~nH6rRDlIIiliCkAPPFRReQ==/com.example.easytdlib-qyCzMsTL4bzTC4vb-lIaAg==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.example.easytdlib
+05-21 15:36:36.652 W/HwCust  ( 2771): CUST VERSION = false, use class = class android.app.HwCustApplicationPackageManagerImpl
+05-21 15:36:36.654 D/nativeloader( 2771): Load libframework-connectivity-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity.jar: ok
+05-21 15:36:36.654 I/HwApiCacheMangerEx( 2771): apicache path=/storage/emulated/0 state=mounted key=com.example.easytdlib#0#256
+05-21 15:36:36.654 I/HwApiCacheMangerEx( 2771): need clear apicache,because volumes changed,oldCnt=0 newCnt=1
+05-21 15:36:36.655 I/HwApiCacheMangerEx( 2771): apicache path=/storage/emulated/0 state=mounted key=com.example.easytdlib#0#0
+05-21 15:36:36.655 I/HwApiCacheMangerEx( 2771): need clear apicache,because volumes changed,oldCnt=1 newCnt=1
+05-21 15:36:36.656 V/GraphicsEnvironment( 2771): Currently set values for:
+05-21 15:36:36.656 V/GraphicsEnvironment( 2771):   angle_gl_driver_selection_pkgs=[]
+05-21 15:36:36.656 V/GraphicsEnvironment( 2771):   angle_gl_driver_selection_values=[]
+05-21 15:36:36.657 V/GraphicsEnvironment( 2771): ANGLE GameManagerService for com.example.easytdlib: false
+05-21 15:36:36.657 V/GraphicsEnvironment( 2771): com.example.easytdlib is not listed in per-application setting
+05-21 15:36:36.657 V/GraphicsEnvironment( 2771): Neither updatable production driver nor prerelease driver is supported.
+05-21 15:36:36.667 I/AwareBitmapCacher( 2771): init processName:com.example.easytdlib pid=2771 uid=10682
+05-21 15:36:36.668 W/FlutterAnimationAdvance( 2771): FlutterAnimationAdvance getInstance()
+05-21 15:36:36.669 E/AwareLog( 2771): AtomicFileUtils: readFileLines file not exist: AtomicFile[/data/user/0/com.example.easytdlib/files/hw_cached_resid.list]
+05-21 15:36:36.691 E/[FASProxy:]( 2771): failed to open /proc/fas/ioctl, errno=2, No such file or directory
+05-21 15:36:36.698 I/SystemFonts( 2771): loadHwSystemFonts, isNightMode true, fontWeightScale is 100
+05-21 15:36:36.699 I/HwTypeface( 2771): update default font
+05-21 15:36:36.700 I/ActivityThread( 2771): finishPreloaded preloadStatus 3
+05-21 15:36:36.701 I/ActivityThread( 2771): finishPreloaded end preloadStatus 3
+05-21 15:36:36.702 V/ActivityThread( 2771): Handling launch of ActivityRecord{23c03ab token=android.os.BinderProxy@61611fa {com.example.easytdlib/com.example.easytdlib.MainActivity}}
+05-21 15:36:36.703 I/OpenGLRenderer( 2771): RenderCache taget:com.example.easytdlib, enableRenderCache: 0
+05-21 15:36:36.703 I/OpenGLRenderer( 2771): No RenderCache config, try to find property.
+05-21 15:36:36.709 E/GamesAware( 2771): IsInSupportList 'com.example.easytdlib' is not a game.
+05-21 15:36:36.710 I/iGraphicsLoader( 2771): [~]A_pPipchG_giv{W$pipch$g_giv{$71<5;1;2MF~]
+05-21 15:36:36.710 I/iGraphicsLoader( 2771): [~]44644<4eW$tj>$eig*_|cgth_*_cu{p`hkf($t>$6113~]
+05-21 15:36:36.710 I/ample.easytdlib( 2771): HwCustType is 0
+05-21 15:36:36.710 E/ample.easytdlib( 2771): open file error
+05-21 15:36:36.710 I/ample.easytdlib( 2771): no cota live update cust policy found
+05-21 15:36:36.710 I/ample.easytdlib( 2771): GetCfgDirRealPolicyValue: custPolicyDirs: /system/magic/base:/system/magic/oversea:/system/magic/oversea_honor:/system/magic/lite:/vendor/etc:/odm/etc:/odm/hn_odm/CLK-L31:/product_h/etc:/product_h/region_comm/oversea:/preas/oversea:/product_h/hn_oem/CLK-L31:/preload/CLK-L31/def/meafnaf:/cust/global:/cust/def/meafnaf:/version/cust/def/meafnaf:/product_h/special_cust/CLK-L31/def/meafnaf:/version/special_cust/CLK-L31/def/meafnaf:/cust/cotalite:/cust/ecota
+05-21 15:36:36.710 I/iGraphicsLoader( 2771): [~]44544<4eW$ji$utp$ctt>$eig*_|cgth_*_cu{p`hkf~]
+05-21 15:36:36.713 I/Resources( 2771): updateConfiguration, style is 0
+05-21 15:36:36.755 V/ActivityThread( 2771): callActivityOnCreate
+05-21 15:36:36.782 D/nativeloader( 2771): Load /data/app/~~nH6rRDlIIiliCkAPPFRReQ==/com.example.easytdlib-qyCzMsTL4bzTC4vb-lIaAg==/base.apk!/lib/arm64-v8a/libtdjni.so using class loader ns clns-4 (caller=/data/app/~~nH6rRDlIIiliCkAPPFRReQ==/com.example.easytdlib-qyCzMsTL4bzTC4vb-lIaAg==/base.apk!classes5.dex): ok
+05-21 15:36:36.860 I/ActivityThread( 2771): add activity client record, r= ActivityRecord{23c03ab token=android.os.BinderProxy@61611fa {com.example.easytdlib/com.example.easytdlib.MainActivity}} token= android.os.BinderProxy@61611fa
+05-21 15:36:36.867 D/TelegramManager( 2771): TDLib ready!
+05-21 15:36:36.867 D/HnContentRecognizerManager( 2771): handleMessage: mCurrentPackageName com.example.easytdlib
+05-21 15:36:36.867 I/DecorView[]( 2771): set decor visibility 4
+05-21 15:36:36.876 D/CompatibilityChangeReporter( 2771): Compat change id reported: 237531167; UID 10682; state: DISABLED
+05-21 15:36:36.879 I/ContentDelivererImpl( 2771): isFeatureOpen: true
+05-21 15:36:36.879 D/HnContentRecognizerManager( 2771): isFeatureEnable: get cache value
+05-21 15:36:36.879 I/ContentDelivererImpl( 2771): isNeedConfig: isReportBlack false isWhitePackage false isGameApp false isFeatureOpen true
+05-21 15:36:36.882 W/OpenGLRenderer( 2771): Unknown dataspace 0
+05-21 15:36:36.888 I/AdrenoGLES-0( 2771): QUALCOMM build                   : 72d8b177be, I020fdb6434
+05-21 15:36:36.888 I/AdrenoGLES-0( 2771): Build Date                       : 02/27/24
+05-21 15:36:36.888 I/AdrenoGLES-0( 2771): OpenGL ES Shader Compiler Version: EV031.36.08.28
+05-21 15:36:36.888 I/AdrenoGLES-0( 2771): Local Branch                     : 
+05-21 15:36:36.888 I/AdrenoGLES-0( 2771): Remote Branch                    : refs/tags/AU_LINUX_ANDROID_LA.VENDOR.1.0.11.00.00.770.073
+05-21 15:36:36.888 I/AdrenoGLES-0( 2771): Remote Branch                    : NONE
+05-21 15:36:36.888 I/AdrenoGLES-0( 2771): Reconstruct Branch               : NOTHING
+05-21 15:36:36.888 I/AdrenoGLES-0( 2771): Build Config                     : S P 12.1.1 AArch64
+05-21 15:36:36.888 I/AdrenoGLES-0( 2771): Driver Path                      : /vendor/lib64/egl/libGLESv2_adreno.so
+05-21 15:36:36.888 I/AdrenoGLES-0( 2771): Driver Version                   : 0615.84
+05-21 15:36:36.895 I/AdrenoGLES-0( 2771): PFP: 0x016ee206, ME: 0x00000000
+05-21 15:36:36.901 D/InputEventReceiver( 2771): dispatchInputInterval 1000000
+05-21 15:36:36.903 I/HwForceDarkManager( 2771): isSystemInDarkMode isResUiModeYes: true, isDarkMode: true
+05-21 15:36:36.904 I/DecorView[]( 2771): set decor visibility 0
+05-21 15:36:36.908 D/PhoneWindow( 2771): onViewRootImplSet activityToken android.os.BinderProxy@61611fa,activityClientRecord ActivityRecord{23c03ab token=android.os.BinderProxy@61611fa {com.example.easytdlib/com.example.easytdlib.MainActivity}},isHnNavigationHide false isHidePrivateFlag = false
+05-21 15:36:36.908 D/HwPhoneWindow( 2771): onViewRootImplSet activityToken android.os.BinderProxy@61611fa,activityClientRecord ActivityRecord{23c03ab token=android.os.BinderProxy@61611fa {com.example.easytdlib/com.example.easytdlib.MainActivity}},isHwNavigationHide false
+05-21 15:36:36.909 D/HiTouch_PressGestureDetector( 2771): onAttached:1
+05-21 15:36:37.155 I/ample.easytdlib( 2771): hiddenapi: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/compose/ui/platform/AndroidComposeView$Companion; (domain=app, TargetSdkVersion=36) using reflection: allowed
+05-21 15:36:37.494 I/ample.easytdlib( 2771): Compiler allocated 6361KB to compile void android.view.ViewRootImpl.performTraversals()
+05-21 15:36:37.681 D/HwGalleryCacheManagerImpl( 2771): mIsEffect:false
+05-21 15:36:37.967 I/SurfaceControl( 2771): SurfaceControl 0xb40000720152e030 com.example.easytdlib/com.example.easytdlib.MainActivity#59639
+05-21 15:36:37.968 I/BufferQueueConsumer( 2771): [](id:ad300000000,api:0,p:-1,c:2771) connect: controlledByApp=false
+05-21 15:36:37.969 I/BufferQueueCore( 2771): BLASTBufferQueue : comm:ample.easytdlib isTargetApp:0
+05-21 15:36:37.969 D/RenderService( 2771): RCS is disable
+05-21 15:36:37.973 I/BufferQueueProducer( 2771): [VRI[MainActivity]#0(BLAST Consumer)0](id:ad300000000,api:0,p:-1,c:2771) connect: api=1 producerControlledByApp=true
+05-21 15:36:37.973 E/OpenGLRenderer( 2771): Unable to match the desired swap behavior.
+05-21 15:36:37.980 I/SurfaceControl( 2771): SurfaceControl 0xb40000720153ac10 Surface(name=5bd1eb NavigationBar0)/@0xf60ee53 - animation-leash of insets_animation#59640
+05-21 15:36:37.980 I/SurfaceControl( 2771): SurfaceControl 0xb40000720153b070 Surface(name=486ca2d StatusBar)/@0xc14f390 - animation-leash of insets_animation#59641
+05-21 15:36:38.083 I/HwForceDarkManager( 2771): setAllowedHwForceDark:false package:com.example.easytdlib mCurrProcessState:0 mIsPackageNameChange:false hwForceDarkState:0 isViewAllowedForceDark:true isLastHonorForceDark:false
+05-21 15:36:38.184 I/Choreographer( 2771): Skipped 72 frames!  The application may be doing too much work on its main thread.
+05-21 15:36:38.195 I/OpenGLRenderer( 2771): Davey! duration=1479ms; Flags=1, FrameTimelineVsyncId=40075488, IntendedVsync=198399669833636, Vsync=198399870183176, InputEventId=0, HandleInputStart=198399873727752, AnimationStart=198399873741554, PerformTraversalsStart=198399874033950, DrawStart=198401050323168, FrameDeadline=198399686500302, FrameInterval=198399873061554, FrameStartTime=16695795, SyncQueued=198401124758012, SyncStart=198401124922022, IssueDrawCommandsStart=198401125796606, SwapBuffers=198401143578377, FrameCompleted=198401149476970, DequeueBufferDuration=28229, QueueBufferDuration=498542, GpuCompleted=198401149476970, SwapBuffersCompleted=198401145278272, DisplayPresentTime=0, CommandSubmissionCompleted=198401143578377, 
+05-21 15:36:38.224 I/HwViewRootImpl( 2771): removeInvalidNode jank list is null
+05-21 15:36:38.224 I/VRI[MainActivity]( 2771): send MSG_WINDOW_FOCUS_CHANGED msg
+05-21 15:36:38.228 D/CallListenerService( 2771): Service created
+05-21 15:36:38.230 D/CompatibilityChangeReporter( 2771): Compat change id reported: 160794467; UID 10682; state: ENABLED
+05-21 15:36:38.231 I/FactoryLoader( 2771): loadFactory() ClassNotFoundException !
+05-21 15:36:38.235 W/HwCust  ( 2771): CUST VERSION = false, use class = class android.app.HwCustNotificationImpl
+05-21 15:36:38.239 W/System.err( 2771): java.lang.SecurityException: Starting FGS with type phoneCall callerApp=ProcessRecord{18cb57b 2771:com.example.easytdlib/u0a682} targetSDK=36 requires permissions: all of the permissions allOf=true [android.permission.FOREGROUND_SERVICE_PHONE_CALL] any of the permissions allOf=false [android.permission.MANAGE_OWN_CALLS, android.app.role.DIALER] 
+05-21 15:36:38.240 W/System.err( 2771): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3098)
+05-21 15:36:38.240 W/System.err( 2771): 	at android.os.Parcel.createException(Parcel.java:3082)
+05-21 15:36:38.240 W/System.err( 2771): 	at android.os.Parcel.readException(Parcel.java:3065)
+05-21 15:36:38.240 W/System.err( 2771): 	at android.os.Parcel.readException(Parcel.java:3007)
+05-21 15:36:38.240 W/System.err( 2771): 	at android.app.IActivityManager$Stub$Proxy.setServiceForeground(IActivityManager.java:6864)
+05-21 15:36:38.240 W/System.err( 2771): 	at android.app.Service.startForeground(Service.java:781)
+05-21 15:36:38.240 W/System.err( 2771): 	at com.example.easytdlib.service.CallListenerService.onCreate(CallListenerService.kt:42)
+05-21 15:36:38.240 W/System.err( 2771): 	at android.app.ActivityThread.handleCreateService(ActivityThread.java:5567)
+05-21 15:36:38.241 W/System.err( 2771): 	at android.app.ActivityThread.-$$Nest$mhandleCreateService(Unknown Source:0)
+05-21 15:36:38.241 W/System.err( 2771): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2904)
+05-21 15:36:38.241 W/System.err( 2771): 	at android.os.Handler.dispatchMessage(Handler.java:117)
+05-21 15:36:38.241 W/System.err( 2771): 	at android.os.Looper.loopOnce(Looper.java:210)
+05-21 15:36:38.241 W/System.err( 2771): 	at android.os.Looper.loop(Looper.java:302)
+05-21 15:36:38.241 W/System.err( 2771): 	at android.app.ActivityThread.main(ActivityThread.java:9702)
+05-21 15:36:38.241 W/System.err( 2771): 	at java.lang.reflect.Method.invoke(Native Method)
+05-21 15:36:38.241 W/System.err( 2771): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:601)
+05-21 15:36:38.241 W/System.err( 2771): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1062)
+05-21 15:36:38.242 W/System.err( 2771): Caused by: android.os.RemoteException: Remote stack trace:
+05-21 15:36:38.242 W/System.err( 2771): 	at com.android.server.am.ActiveServices.validateForegroundServiceType(ActiveServices.java:2730)
+05-21 15:36:38.242 W/System.err( 2771): 	at com.android.server.am.ActiveServices.setServiceForegroundInnerLocked(ActiveServices.java:2426)
+05-21 15:36:38.242 W/System.err( 2771): 	at com.android.server.am.ActiveServices.setServiceForegroundLocked(ActiveServices.java:1780)
+05-21 15:36:38.242 W/System.err( 2771): 	at com.android.server.am.ActivityManagerService.setServiceForeground(ActivityManagerService.java:14567)
+05-21 15:36:38.242 W/System.err( 2771): 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:3440)
+05-21 15:36:38.242 W/System.err( 2771): callee: null 2113/2847
+05-21 15:36:38.250 I/OpenGLRenderer( 2771): Davey! duration=1263ms; Flags=0, FrameTimelineVsyncId=40075547, IntendedVsync=198399937154768, Vsync=198401139943568, InputEventId=0, HandleInputStart=198401151567595, AnimationStart=198401151572231, PerformTraversalsStart=198401185896762, DrawStart=198401186145616, FrameDeadline=198401172426057, FrameInterval=198401151140564, FrameStartTime=16705400, SyncQueued=198401190893637, SyncStart=198401191095772, IssueDrawCommandsStart=198401191424054, SwapBuffers=198401194116710, FrameCompleted=198401201202127, DequeueBufferDuration=25677, QueueBufferDuration=649531, GpuCompleted=198401201202127, SwapBuffersCompleted=198401195460356, DisplayPresentTime=0, CommandSubmissionCompleted=198401194116710, 
+05-21 15:36:38.251 E/RtgSchedIpcFile( 2771): RtgSchedIpcFile xxx failed to open /proc/2771/rtg
+05-21 15:36:38.251 E/RtgSchedIpcFile( 2771): RtgSchedIpcFile xxx failed to open /proc/rtg_gki/ioctl.
+05-21 15:36:38.251 I/RmeSchedManager( 2771): init Rme, version is: v1.0
+05-21 15:36:38.251 E/RtgSchedIpcFile( 2771): RtgSchedIpcFile xxx failed to open /proc/2771/rtg
+05-21 15:36:38.251 E/RtgSchedIpcFile( 2771): RtgSchedIpcFile xxx failed to open /proc/rtg_gki/ioctl.
+05-21 15:36:38.251 I/RmeSchedManager( 2771): init Rme, version is: v1.0
+05-21 15:36:38.251 E/RtgSchedIpcFile( 2771): setCommandByIoctl not opened
+05-21 15:36:38.251 D/RtgSched( 2771): resetRtgSchedHandle failed enable:1
+05-21 15:36:38.258 V/ImeFocusController( 2771): onWindowFocus: DecorView@5bafca2[MainActivity] softInputMode=STATE_UNSPECIFIED|ADJUST_PAN|IS_FORWARD_NAVIGATION
+05-21 15:36:38.258 D/InputMethodManager( 2771): onViewFocusChangedInternal, view=DecorView@5bafca2[MainActivity],focus=false,windowFocus=true,window=android.view.ViewRootImpl$W@e31d33,displayId=0,temporaryDetach=false,hasImeFocus=true
+05-21 15:36:38.259 V/InputMethodManager( 2771): Restarting due to mRestartOnNextWindowFocus as true
+05-21 15:36:38.259 V/InputMethodManager( 2771): checkFocus: view=null next=DecorView@5bafca2[MainActivity] force=true package=<none>
+05-21 15:36:38.259 W/InputMethodManager( 2771): startInputReason = 1
+05-21 15:36:38.259 V/InputMethodManager( 2771): Starting input: editorInfo=android.view.inputmethod.EditorInfo@c0b28f0 ic=null
+05-21 15:36:38.259 V/InputMethodManager( 2771): START INPUT: view=DecorView@5bafca2[MainActivity],focus=false,windowFocus=true,window=android.view.ViewRootImpl$W@e31d33,displayId=0,temporaryDetach=false,hasImeFocus=true ic=null editorInfo=android.view.inputmethod.EditorInfo@c0b28f0 startInputFlags=VIEW_HAS_FOCUS|INITIAL_CONNECTION
+05-21 15:36:38.264 I/InputMethodManager( 2771): Starting input: Bind result=InputBindResult{result=SUCCESS_WAITING_IME_SESSION method=null id=com.touchtype.swiftkey/com.touchtype.KeyboardService sequence=5376 virtualDisplayToScreenMatrix=null isInputMethodSuppressingSpellChecker=false}
+05-21 15:36:38.267 I/InputMethodManager( 2771): handleMessage: MSG_SET_ACTIVE true, was false
+05-21 15:36:38.271 I/InputMethodManager( 2771): handleMessage: MSG_BIND 5376,com.touchtype.swiftkey/com.touchtype.KeyboardService
+05-21 15:36:38.271 W/InputMethodManager( 2771): startInputReason = 6
+05-21 15:36:38.271 V/InputMethodManager( 2771): Starting input: editorInfo=android.view.inputmethod.EditorInfo@2f040ee ic=null
+05-21 15:36:38.271 V/InputMethodManager( 2771): Starting input: finished by someone else. view=DecorView@5bafca2[MainActivity],focus=false,windowFocus=true,window=android.view.ViewRootImpl$W@e31d33,displayId=0,temporaryDetach=false,hasImeFocus=true servedView=DecorView@5bafca2[MainActivity],focus=false,windowFocus=true,window=android.view.ViewRootImpl$W@e31d33,displayId=0,temporaryDetach=false,hasImeFocus=true mServedConnecting=false
+05-21 15:36:38.279 I/SurfaceControl( 2771): SurfaceControl 0xb400007201538bb0 Surface(name=5bd1eb NavigationBar0)/@0xf60ee53 - animation-leash of insets_animation#59640
+05-21 15:36:38.279 I/SurfaceControl( 2771): SurfaceControl 0xb40000720153add0 Surface(name=486ca2d StatusBar)/@0xc14f390 - animation-leash of insets_animation#59641
+05-21 15:36:38.279 I/SurfaceControl( 2771): SurfaceControl 0xb40000720153a0b0 Surface(name=b29b868 InputMethod)/@0x9b7e967 - animation-leash of insets_animation#59643
+05-21 15:36:38.282 I/SurfaceControl( 2771): nativeRelease 0xb40000720153ac10 count: 1 name: Surface(name=5bd1eb NavigationBar0)/@0xf60ee53 - animation-leash of insets_animation#59640
+05-21 15:36:38.282 I/SurfaceControl( 2771): ~SurfaceControl 0xb40000720153ac10 Surface(name=5bd1eb NavigationBar0)/@0xf60ee53 - animation-leash of insets_animation#59640
+05-21 15:36:38.282 I/SurfaceControl( 2771): nativeRelease 0xb40000720153b070 count: 1 name: Surface(name=486ca2d StatusBar)/@0xc14f390 - animation-leash of insets_animation#59641
+05-21 15:36:38.282 I/SurfaceControl( 2771): ~SurfaceControl 0xb40000720153b070 Surface(name=486ca2d StatusBar)/@0xc14f390 - animation-leash of insets_animation#59641
+05-21 15:36:39.353 I/Hwaps   ( 2771): APS: EventAnalyzed: initAPS: version is 11.0.0.4
+05-21 15:36:39.353 D/Hwaps   ( 2771): Fpsrequest create,type:EXACTLY_IDENTIFY
+05-21 15:36:39.353 D/Hwaps   ( 2771): Fpsrequest create,type:EXACTLY_IDENTIFY
+05-21 15:36:39.353 D/Hwaps   ( 2771): Fpsrequest create,type:OPENGL_SETTING
+05-21 15:36:39.353 D/Hwaps   ( 2771): FpsController create
+05-21 15:36:39.354 D/Hwaps   ( 2771): APS: EventAnalyzed: reInitFpsPara :mBaseFps = 90; mMaxFps = 90
+05-21 15:36:39.355 I/HiTouch_PressGestureDetector( 2771): checkDoublePointerLimit:xPoss,yPoss:923,2266
+05-21 15:36:39.370 D/HwViewRootImpl( 2771): GPLOG: params  TraceInputParams 0 pkg empty self com.example.easytdlib
+05-21 15:36:39.400 D/Hwaps   ( 2771): APS: EventAnalyzed: registerCallbackInApsManagerService, mPkgName:com.example.easytdlib; result = false
+05-21 15:36:39.400 W/HiTouch_PressGestureDetector( 2771): action:Up,touchSlop:24,interrupted:false
+05-21 15:36:39.404 W/HwApsManager( 2771): HwApsManagerService, registerCallback, start !
+05-21 15:36:39.480 D/CompatibilityChangeReporter( 2771): Compat change id reported: 210923482; UID 10682; state: ENABLED
+05-21 15:36:39.668 D/CompatibilityChangeReporter( 2771): Compat change id reported: 170233598; UID 10682; state: ENABLED
+05-21 15:36:39.683 I/Resources( 2771): getText curConfig:{1.0 434mcc8mnc [ru_FR] ldltr sw360dp w360dp h768dp 480dpi nrml long port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2412) mAppBounds=Rect(0, 108 - 1080, 2412) mMaxBounds=Rect(0, 0 - 1080, 2412) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} suim:1 fontWeightScale:100 changeUserFlag:0 changeUiModeFlag:0 fullScreenVideoFlag:0 splitScreenState:0 landScapeFreeformFlag:1 hoverMode:0 s.1 fontWeightAdjustment=0} result:OK
+05-21 15:36:39.683 I/Resources( 2771): getText curConfig:{1.0 434mcc8mnc [ru_FR] ldltr sw360dp w360dp h768dp 480dpi nrml long port night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2412) mAppBounds=Rect(0, 108 - 1080, 2412) mMaxBounds=Rect(0, 0 - 1080, 2412) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} suim:1 fontWeightScale:100 changeUserFlag:0 changeUiModeFlag:0 fullScreenVideoFlag:0 splitScreenState:0 landScapeFreeformFlag:1 hoverMode:0 s.1 fontWeightAdjustment=0} result:Отмена
+05-21 15:36:40.046 I/HwViewRootImpl( 2771): removeInvalidNode jank list is null
+05-21 15:36:40.973 I/HiTouch_PressGestureDetector( 2771): checkDoublePointerLimit:xPoss,yPoss:865,1584
+05-21 15:36:41.016 W/HiTouch_PressGestureDetector( 2771): action:Up,touchSlop:24,interrupted:false
+05-21 15:36:41.022 D/CompatibilityChangeReporter( 2771): Compat change id reported: 147798919; UID 10682; state: ENABLED
